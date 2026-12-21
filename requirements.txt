@@ -1,0 +1,5 @@
+requests
+pyjwt
+urllib3
+z3-solver        # rev/orrery only
+# system tools: tesseract (web/say-cheese), sshpass + openssh-client (wifi/chimera), openvpn (VPN labs)

@@ -34,7 +34,7 @@ python3 <category>/<challenge>/solve.py https://<instance>.euN.ctf.bracken.sh [-
 | [Dead Letter](machines/dead-letter) | Machines | fr1d4y | Medium | OpenSMTPD CVE-2020-7247; sudo `-R` CVE-2025-32463 | `solve.py <link> --code N` | PASS (user + root) |
 | [Ledger Room](machines/ledger-room) | Machines | fr1d4y | Hard | Anonymous FTP creds, MSSQL `EXECUTE AS` chain, `xp_cmdshell`, linked server | `solve.py <link> --code N` | PASS (user + root) |
 | [Palindrome](machines/palindrome) | Machines | Dream | Insane | Homoglyphs, bus crypto, DNS rebinding, `node:vm` escape, TPM nonce, spectrogram | `solve.py <link>` (stages 1 and 9) | stage 1 PASS; stages 2–9 manual |
-| [Chimera](wifi/chimera) | WiFi | Dream | Hard | Evil twin PEAP-MSCHAPv2, asleap, CVE-2021-20090 | `solve.py <link>` | @@CHIM@@ |
+| [Chimera](wifi/chimera) | WiFi | Dream | Hard | Evil twin PEAP-MSCHAPv2, asleap, CVE-2021-20090 | `solve.py <link>` | PASS |
 
 ## How these were tested
 The event servers were down while this repo was written, so every PoC was run **offline**: the real lab images and the real instance page ran on a local copy of the lab controller, and each `solve.py` was run against it one at a time, through the same OpenVPN config players get. A run counts as PASS only when the printed flag equals the flag the lab was started with.
